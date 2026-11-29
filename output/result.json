@@ -1,0 +1,15 @@
+{
+    "candidate_name": "Avi Yadav",
+    "candidate_matched_skills": [
+        "java",
+        "python",
+        "sql"
+    ],
+    "candidate_unmatched_skills": [
+        "data analysis",
+        "numpy",
+        "pandas",
+        "visualization"
+    ],
+    "candidate_matched_perc.": 42.86
+}
